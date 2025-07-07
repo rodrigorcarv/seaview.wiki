@@ -1,4 +1,4 @@
-### Escopo do projeto (https://github.com/rodrigorcarv/seaview/wiki/_escopo)
+### [Escopo do projeto] (https://github.com/rodrigorcarv/seaview/wiki/_escopo)
 
 > Descrever de maneira macro sobre o objetivo do projeto juntamente com o escopo e seus macro points.
 
