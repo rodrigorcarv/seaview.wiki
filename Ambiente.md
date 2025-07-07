@@ -1,9 +1,7 @@
-### Ambiente
+### Acessos
 
-## Acessos
+### Ambiente de desenvolvimento
 
-## Ambiente de desenvolvimento
+### Processo de CI/CD
 
-## Processo de CI/CD
-
-## Segurança
+### Segurança
