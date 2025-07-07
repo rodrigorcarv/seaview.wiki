@@ -11,4 +11,8 @@
 
 ### Processo de CI/CD
 
+> Desenho do processo de CI/CD
+
 ### Segurança
+
+> Ferramentas de segunça aplicada para cada ambiente
