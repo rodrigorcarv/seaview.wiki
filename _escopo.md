@@ -1,7 +1,6 @@
 # Definição do produto 
 
-### Descrever Objetivos do Projeto
-
+Descrever Objetivos do Projeto
 <Responder de modo descritor as peguntas abaixo >
 
 > Quais são os objetivos do projeto?
