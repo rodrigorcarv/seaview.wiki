@@ -6,5 +6,9 @@
 
 > Descrever ambiente
 
+### [Políticas](https://github.com/rodrigorcarv/seaview/wiki/_politicas)
+
+> Descrever quais de modo resumido sobre legibilidade de código e qualidade
+
 
 
